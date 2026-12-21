@@ -1,0 +1,5 @@
+Cu_fF,total_cap_fF,predicted_max_error_mV_from_Cp,ideal_level_spacing_mV,max_voltage_error_mV_simulated,settling_time_ns_to_half_level_tol,settling_time_ns_to_15mV,min_adjacent_spacing_mV_simulated,notes
+10,600,138.5,240.0,,,,,
+20,1200,72.0,240.0,,,,,
+50,3000,29.5,240.0,,,,,
+100,6000,14.9,240.0,,,,,

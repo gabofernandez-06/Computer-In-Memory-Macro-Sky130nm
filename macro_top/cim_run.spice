@@ -1,0 +1,40 @@
+* analysis for the four-row test (included from the testbench code block)
+.control
+run
+
+let p_inst = (-v(VDD) * v1#branch)
+meas tran avg_p avg p_inst from=10n to=90n
+let e_total = avg_p * 80e-9
+
+meas tran vo_hi FIND v(Vo_shared) AT=9.8n
+meas tran vo_pre FIND v(Vo_shared) AT=7.0n
+meas tran vo_at_14p8 FIND v(Vo_shared) AT=14.8n
+meas tran out_at_9p8 FIND v("out[0]") AT=9.8n
+meas tran outb_at_9p8 FIND v("outb[0]") AT=9.8n
+meas tran out_at_14p8 FIND v("out[0]") AT=14.8n
+meas tran outb_at_14p8 FIND v("outb[0]") AT=14.8n
+
+echo "=== Four-Row Active Test Results ==="
+print avg_p
+print e_total
+print vo_hi
+print vo_pre
+print vo_at_14p8
+print out_at_9p8
+print outb_at_9p8
+print out_at_14p8
+print outb_at_14p8
+
+set color0=white
+set color1=black
+set color2=red
+set color3=blue
+set color4=green
+set color5=orange
+
+plot v(Vo_shared) v(sense_node) title "Four-Row CIM Share and Reference"
+plot v("out[0]") v("outb[0]") title "Sense Amplifier Outputs"
+plot v(clkb) v(clk) v(Vo_shared) v("out[0]") v("outb[0]") xlimit 0 20n title "Amp timing"
+plot v("sum[3]") v("sum[2]") v("sum[1]") v("sum[0]") xlimit 0 100n title "Sum Outputs [3:0]"
+plot v(x1.q) v("lac[0]") v("lac[1]") v("lac[2]") v("lac[3]") xlimit 0 20n title "Weight state and LAC lines"
+.endc

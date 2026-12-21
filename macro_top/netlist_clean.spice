@@ -1,0 +1,313 @@
+** sch_path: /foss/designs/mantissa_macro_4x4_tb.sch
+**.subckt mantissa_macro_4x4_tb
+XM1 BL[0] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM2 BLB[0] precharge BL[0] VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM3 BLB[0] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM4 BLB[1] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM5 BL[1] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM6 BLB[1] precharge BL[1] VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM7 BLB[2] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM8 BL[2] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM9 BLB[2] precharge BL[2] VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM10 BLB[3] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM11 BL[3] precharge VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0
++ sd=0 mult=1
+XM12 BLB[3] precharge BL[3] VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0
++ sb=0 sd=0 mult=1
+C10 outB[0] GND 10f
+VSEL net1 GND PULSE(0 1.8 15n 100p 100p 30n 60n)
+x20 LAC[0] net1 VDD VLDAT_clk sum[0] LAS[0] LAC[1] sum[1] LAS[1] LAC[2] sum[2] LAS[2] LAC[3] sum[3] LAS[3] ldatsch
+x1 WL[0] XM[0] BL[0] BLB[0] LAS[0] LAC[0] XMB[0] mantissa_sram_cell2
+x2 WL[0] XM[0] BL[1] BLB[1] LAS[1] LAC[1] XMB[0] mantissa_sram_cell2
+x3 WL[0] XM[0] BL[2] BLB[2] LAS[2] LAC[2] XMB[0] mantissa_sram_cell2
+x4 WL[0] XM[0] BL[3] BLB[3] LAS[3] LAC[3] XMB[0] mantissa_sram_cell2
+x5 WL[1] XM[1] BL[3] BLB[3] LAS[3] LAC[3] XMB[1] mantissa_sram_cell2
+x6 WL[1] XM[1] BL[2] BLB[2] LAS[2] LAC[2] XMB[1] mantissa_sram_cell2
+x7 WL[1] XM[1] BL[1] BLB[1] LAS[1] LAC[1] XMB[1] mantissa_sram_cell2
+x8 WL[1] XM[1] BL[0] BLB[0] LAS[0] LAC[0] XMB[1] mantissa_sram_cell2
+x9 WL[2] XM[2] BL[0] BLB[0] LAS[0] LAC[0] XMB[2] mantissa_sram_cell2
+x10 WL[2] XM[2] BL[1] BLB[1] LAS[1] LAC[1] XMB[2] mantissa_sram_cell2
+x11 WL[2] XM[2] BL[2] BLB[2] LAS[2] LAC[2] XMB[2] mantissa_sram_cell2
+x12 WL[2] XM[2] BL[3] BLB[3] LAS[3] LAC[3] XMB[2] mantissa_sram_cell2
+x13 WL[3] XM[3] BL[3] BLB[3] LAS[3] LAC[3] XMB[3] mantissa_sram_cell2
+x14 WL[3] XM[3] BL[2] BLB[2] LAS[2] LAC[2] XMB[3] mantissa_sram_cell2
+x15 WL[3] XM[3] BL[1] BLB[1] LAS[1] LAC[1] XMB[3] mantissa_sram_cell2
+x16 WL[3] XM[3] BL[0] BLB[0] LAS[0] LAC[0] XMB[3] mantissa_sram_cell2
+C1 out[0] GND 10f
+x22 clk sense_node Vo_shared out[0] outB[0] latched_sense_amp_v3
+x19 prod[0] sum[0] prod[1] sum[1] prod[2] sum[2] prod[3] sum[3] out[0] shift_and_add
+x17 LAC[0] LAC[2] LAC[3] LAC[1] clk Vo_shared switched_cap_array
+**** begin user architecture code
+
+* Transient Analysis Test Script - 4x4 CIM Macro (Single-Row Active Test - Row 0)
+
+* --- Model Includes ---
+.include ldatsch.spice
+
+* --- Power Supplies and Reference Voltages ---
+V1 VDD GND 1.8
+VVref Vref GND DC 0.9
+V_ref sense_node GND 0.85
+
+* --- Digital Rail Ties and Globals ---
+VPWR VPWR GND 1.8
+VGNDtie VGND GND 0
+VPB VPB GND 1.8
+VNB VNB GND 0
+VCC VCC GND 1.8
+VSS VSS GND 0
+.GLOBAL VPWR VGND VPB VNB VDD GND
+
+* --- Control Signals and Clocks ---
+VCLK clk GND PULSE(0 1.8 5n 100p 100p 5n 10n)
+Vldat_clk VLDAT_CLK GND PULSE(0 1.8 85n 100p 100p 10n 1000n)
+VPRE precharge GND PULSE(1.8 0 4.9n 100p 100p 4.9n 10n)
+
+* --- Wordline Stimulus (Row 0 Active Only) ---
+VWL0 WL[0] GND PULSE(0 1.8 5n 100p 100p 4.8n 10n)
+VWL1 WL[1] GND 0
+VWL2 WL[2] GND 0
+VWL3 WL[3] GND 0
+
+* --- Multiply / Compute Control Stimulus (Row 0 Active) ---
+VXM0  XM[0]  GND 1.8
+VXMB0 XMB[0] GND 0.0
+VXM1  XM[1]  GND 0.0
+VXMB1 XMB[1] GND 1.8
+VXM2  XM[2]  GND 0.0
+VXMB2 XMB[2] GND 1.8
+VXM3  XM[3]  GND 0.0
+VXMB3 XMB[3] GND 1.8
+
+* --- Partial Products Stimulus ---
+Vprod0 prod[0] GND PULSE(0 1.8 0 100p 100p 10n 20n)
+Vprod1 prod[1] GND PULSE(0 1.8 0 100p 100p 20n 40n)
+Vprod2 prod[2] GND PULSE(0 1.8 0 100p 100p 40n 80n)
+Vprod3 prod[3] GND PULSE(0 1.8 0 100p 100p 80n 160n)
+
+* --- Matrix Weights - Initialized State (Row 0 = 1, Rows 1-3 = 0) ---
+.ic v(x1.q)=1.8 v(x1.q_bar)=0
+.ic v(x2.q)=1.8 v(x2.q_bar)=0
+.ic v(x3.q)=1.8 v(x3.q_bar)=0
+.ic v(x4.q)=1.8 v(x4.q_bar)=0
+
+.ic v(x5.q)=0 v(x5.q_bar)=1.8
+.ic v(x6.q)=0 v(x6.q_bar)=1.8
+.ic v(x7.q)=0 v(x7.q_bar)=1.8
+.ic v(x8.q)=0 v(x8.q_bar)=1.8
+
+.ic v(x9.q)=0 v(x9.q_bar)=1.8
+.ic v(x10.q)=0 v(x10.q_bar)=1.8
+.ic v(x11.q)=0 v(x11.q_bar)=1.8
+.ic v(x12.q)=0 v(x12.q_bar)=1.8
+
+.ic v(x13.q)=0 v(x13.q_bar)=1.8
+.ic v(x14.q)=0 v(x14.q_bar)=1.8
+.ic v(x15.q)=0 v(x15.q_bar)=1.8
+.ic v(x16.q)=0 v(x16.q_bar)=1.8
+
+* --- Simulation Command ---
+.tran 100p 100n uic
+.save all
+
+* --- Control Block & Analysis ---
+.control
+run
+
+* Power and Energy Calculation
+let p_inst = (-v(VDD) * v1#branch)
+meas tran avg_p avg p_inst from=10n to=90n
+let e_total = avg_p * 80e-9
+
+* Compute-Line Voltage Sampling
+meas tran vmax_vo MAX v(Vo_shared) from=0n to=100n
+meas tran vo_sample20 FIND v(Vo_shared) AT=20n
+
+* Timing / Propagation Delay to Output Latch
+meas tran clk_t2 WHEN v(clk)=0.9 RISE=2
+meas tran prop_delay_sum3 TRIG v(clk) VAL=0.9 RISE=2 TARG v(sum[3]) VAL=0.9 RISE=1
+
+echo "=== Single-Row Active Test Results ==="
+print avg_p
+print e_total
+print vmax_vo
+print vo_sample20
+
+* Plot Configuration
+set color0=white
+set color1=black
+set color2=red
+set color3=blue
+set color4=green
+set color5=orange
+
+plot v(Vo_shared) v(sense_node) title "Single-Row CIM Share and Reference"
+plot v(out[0]) v(outB[0]) title "Sense Amplifier Outputs"
+plot v(sum[3]) v(sum[2]) v(sum[1]) v(sum[0]) xlimit 0 100n title "Sum Outputs [3:0] - Single Row Active"
+
+.endc
+.end
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  ldatsch.sym # of pins=15
+** sym_path: /foss/designs/ldatsch.sym
+** sch_path: /foss/designs/ldatsch.sch
+.subckt ldatsch LAC[0] LDAT_SEL0 LDAT_EN LDAT_CLK S0 LAS[0] LAC[1] S1 LAS[1] LAC[2] S2 LAS[2] LAC[3] S3 LAS[3]
+*.ipin LDAT_SEL0
+*.ipin LDAT_EN
+*.ipin LAC[0]
+*.ipin LAS[0]
+*.ipin LAC[1]
+*.ipin LAS[1]
+*.ipin LAC[2]
+*.ipin LAS[2]
+*.ipin LAS[3]
+*.ipin LAC[3]
+*.ipin LDAT_CLK
+*.opin S0
+*.opin S1
+*.opin S2
+*.opin S3
+x1 LAC[0] LAS[0] LDAT_SEL0 VGND VNB VPB VPWR net2 sky130_fd_sc_hd__mux2_2
+x2 net2 LDAT_EN VGND VNB VPB VPWR net8 sky130_fd_sc_hd__and2_2
+x3 LDAT_CLK net8 VGND VNB VPB VPWR S0 sky130_fd_sc_hd__dfxtp_2
+x4 LAC[1] LAS[1] LDAT_SEL0 VGND VNB VPB VPWR net3 sky130_fd_sc_hd__mux2_2
+x5 LAC[2] LAS[2] LDAT_SEL0 VGND VNB VPB VPWR net4 sky130_fd_sc_hd__mux2_2
+x6 LAC[3] LAS[3] LDAT_SEL0 VGND VNB VPB VPWR net1 sky130_fd_sc_hd__mux2_2
+x7 net3 LDAT_EN VGND VNB VPB VPWR net7 sky130_fd_sc_hd__and2_2
+x8 net4 LDAT_EN VGND VNB VPB VPWR net6 sky130_fd_sc_hd__and2_2
+x9 net1 LDAT_EN VGND VNB VPB VPWR net5 sky130_fd_sc_hd__and2_2
+x10 LDAT_CLK net7 VGND VNB VPB VPWR S1 sky130_fd_sc_hd__dfxtp_2
+x11 LDAT_CLK net6 VGND VNB VPB VPWR S2 sky130_fd_sc_hd__dfxtp_2
+x12 LDAT_CLK net5 VGND VNB VPB VPWR S3 sky130_fd_sc_hd__dfxtp_2
+.ends
+
+
+* expanding   symbol:  mantissa_sram_cell2.sym # of pins=7
+** sym_path: /foss/designs/CIM_4x4_macro/mantissa_sram_cell2.sym
+** sch_path: /foss/designs/CIM_4x4_macro/mantissa_sram_cell2.sch
+.subckt mantissa_sram_cell2 WL XM BL BLB LAS LAC XMB
+*.ipin XM
+*.ipin XMB
+*.ipin WL
+*.ipin BL
+*.ipin BLB
+*.ipin LAS
+*.ipin LAC
+XM2 VDD Q_bar Q VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Q_bar Q VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 BLB WL Q_bar GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.6 nf=1 ad=0.174 as=0.174 pd=1.78 ps=1.78 nrd=0.483333333333333
++ nrs=0.483333333333333 sa=0 sb=0 sd=0 mult=1
+XM5 Q_bar Q GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.2 nf=1 ad=0.348 as=0.348 pd=2.98 ps=2.98 nrd=0.241666666666667
++ nrs=0.241666666666667 sa=0 sb=0 sd=0 mult=1
+XM7 Q WL BL GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.6 nf=1 ad=0.174 as=0.174 pd=1.78 ps=1.78 nrd=0.483333333333333
++ nrs=0.483333333333333 sa=0 sb=0 sd=0 mult=1
+XM8 Q Q_bar GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.2 nf=1 ad=0.348 as=0.348 pd=2.98 ps=2.98 nrd=0.241666666666667
++ nrs=0.241666666666667 sa=0 sb=0 sd=0 mult=1
+XM1 LAC XMB GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM6 Q XM LAC GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM9 LAS Q XMB GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.2 nf=1 ad=0.348 as=0.348 pd=2.98 ps=2.98 nrd=0.241666666666667
++ nrs=0.241666666666667 sa=0 sb=0 sd=0 mult=1
+XM10 LAS Q XM VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  CIM_4x4_macro/latched_sense_amp_v3.sym # of pins=5
+** sym_path: /foss/designs/CIM_4x4_macro/latched_sense_amp_v3.sym
+** sch_path: /foss/designs/CIM_4x4_macro/latched_sense_amp_v3.sch
+.subckt latched_sense_amp_v3 EN inp inn out outB
+*.ipin EN
+*.ipin inn
+*.ipin inp
+*.opin outB
+*.opin out
+XM13 net1 EN VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XM14 net2 inp net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XM15 net3 inn net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XM16 out outB GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58 nrd=0.03625 nrs=0.03625 sa=0 sb=0
++ sd=0 mult=1
+XM17 outB out GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58 nrd=0.03625 nrs=0.03625 sa=0 sb=0
++ sd=0 mult=1
+XM18 outB EN GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58 nrd=0.03625 nrs=0.03625 sa=0 sb=0
++ sd=0 mult=1
+XM19 out EN GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58 nrd=0.03625 nrs=0.03625 sa=0 sb=0
++ sd=0 mult=1
+XM1 outB out net2 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XM2 out outB net3 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+.ends
+
+
+* expanding   symbol:  CIM_4x4_macro/shift_and_add.sym # of pins=9
+** sym_path: /foss/designs/CIM_4x4_macro/shift_and_add.sym
+** sch_path: /foss/designs/CIM_4x4_macro/shift_and_add.sch
+.subckt shift_and_add prod[0] sum[0] prod[1] sum[1] prod[2] sum[2] prod[3] sum[3] out[0]
+*.ipin prod[1]
+*.opin sum[0]
+*.opin sum[3]
+*.ipin prod[2]
+*.ipin prod[3]
+*.opin sum[1]
+*.opin sum[2]
+*.ipin prod[0]
+*.ipin out[0]
+x6 prod[0] prod[1] VGND VNB VPB VPWR sum[0] sky130_fd_sc_hd__xor2_1
+x8 prod[0] prod[1] VGND VNB VPB VPWR net1 sky130_fd_sc_hd__and2_1
+x10 net1 prod[2] VGND VNB VPB VPWR sum[1] sky130_fd_sc_hd__xor2_1
+x9 net1 prod[2] VGND VNB VPB VPWR net2 sky130_fd_sc_hd__and2_1
+x12 net2 prod[3] VGND VNB VPB VPWR sum[2] sky130_fd_sc_hd__xor2_1
+x13 net2 prod[3] VGND VNB VPB VPWR net3 sky130_fd_sc_hd__and2_1
+x14 net3 out[0] VGND VNB VPB VPWR sum[3] sky130_fd_sc_hd__xor2_1
+.ends
+
+
+* expanding   symbol:  CIM_4x4_macro/switched_cap_array.sym # of pins=6
+** sym_path: /foss/designs/CIM_4x4_macro/switched_cap_array.sym
+** sch_path: /foss/designs/CIM_4x4_macro/switched_cap_array.sch
+.subckt switched_cap_array LAC[0] LAC[2] LAC[3] LAC[1] clk Vo_shared
+*.ipin LAC[0]
+*.ipin LAC[1]
+*.ipin LAC[2]
+*.ipin LAC[3]
+*.ipin clk
+*.opin Vo_shared
+C1 Vo_shared net1 1f
+C2 Vo_shared net2 2f
+C3 Vo_shared net3 4f
+C4 Vo_shared net4 8f
+S0 clk net1 LAC[0] GND SW1
+S_1 clk net2 LAC[1] GND SW1
+S2 clk net3 LAC[2] GND SW1
+S3 clk net4 LAC[3] GND SW1
+C5 Vo_shared GND 1f
+.ends
+
+.GLOBAL VDD
+.GLOBAL GND
+**** begin user architecture code
+.MODEL SW1 SW
++ VT=0.9 VH=0.01
++ RON=0.01 ROFF=10G
+**** end user architecture code
+.end
