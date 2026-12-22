@@ -49,3 +49,7 @@ Transistor-level schematic and NGspice transient verification of a **4×4 hybrid
 | **4×4 CIM Macro (Top)** | ![4x4 Macro Schematic](plots/macro_4x4_schematic.png) |
 | **6T+ Compute Bitcell (`mantissa_sram_cell2`)** | ![SRAM Cell Schematic](plots/sram_cell_schematic.png) |
 | **Latched Sense Amplifier (`latched_sense_amp_v3`)** | ![LSA Schematic](plots/lsa_schematic.png) |
+
+## Reference Documentation (`docs/`)
+
+* [`docs/4x4_6T_CIM_Macro_9_28_2026.pdf`](docs/4x4_6T_CIM_Macro_9_28_2026.pdf) — Sept 28, 2026 architecture and block-level simulation report (snapshot; later netlist/sweep updates in this repo are not all reflected in the PDF).
