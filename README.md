@@ -41,3 +41,11 @@ Transistor-level schematic and NGspice transient verification of a **4×4 hybrid
 * **Drop raw `.sch` text dumps from `README.md`**, keeping them in `schematics/` so GitHub renders the docs cleanly.
 * **Normalize `VLDAT_clk` / `VLDAT_CLK` casing** and verify `x17` pin ordering (`LAC[0], LAC[2], LAC[3], LAC[1]`) matches your bus labels so anyone reproducing the deck gets a clean run.
 * **Pin a short "Open Issues" checklist** right below the caveats (`S0–S3` hookup, `Code 1` feedthrough, post-layout extraction) so reviewers immediately see your next engineering steps[cite: 23, 26, 27, 32, 35, 36].
+
+## Schematic Snapshots (`plots/`)
+
+| Block | Schematic |
+| :--- | :--- |
+| **4×4 CIM Macro (Top)** | ![4x4 Macro Schematic](plots/macro_4x4_schematic.png) |
+| **6T+ Compute Bitcell (`mantissa_sram_cell2`)** | ![SRAM Cell Schematic](plots/sram_cell_schematic.png) |
+| **Latched Sense Amplifier (`latched_sense_amp_v3`)** | ![LSA Schematic](plots/lsa_schematic.png) |
